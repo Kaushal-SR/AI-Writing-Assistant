@@ -1,0 +1,12 @@
+# --- Core UI -------------------------------------------------------
+streamlit>=1.36
+
+# --- Live model providers (optional - Demo mode works without them)
+openai>=1.30
+google-genai>=1.0
+
+# --- Optional: load API keys from a local .env file ----------------
+python-dotenv>=1.0
+
+# --- Tests (dev only) ----------------------------------------------
+pytest>=8.0
